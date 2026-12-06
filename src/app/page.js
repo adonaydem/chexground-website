@@ -154,16 +154,16 @@ export default function Home() {
           </div>
         </section>
         <CiteUs
-          entryType="misc"
-          citationKey="gebremedhin2026chexgroundanatomicalregiontokens"
-          title="CheXGround: Anatomical Region Tokens for Grounded Longitudinal Chest X-ray Interpretation"
-          authors={authors.map((author) => author.name)}
-          year="2026"
-          eprint="2608.30758"
-          archivePrefix="arXiv"
-          primaryClass="cs.CV"
-          url="https://arxiv.org/abs/2608.30758"
-        />
+  entryType="inproceedings"
+  citationKey="gebremedhin2026chexground"
+  title="CheXGround: Anatomical Region Tokens for Grounded Longitudinal Chest X-ray Interpretation"
+  authors={authors.map((author) => author.name)}
+  booktitle="Proceedings of the British Machine Vision Conference (BMVC)"
+  year="2026"
+  publisher="BMVA"
+  doi="10.5244/C.40.231"
+  url="https://doi.org/10.5244/C.40.231"
+/>
       </main>
       <Footer />
     </>
